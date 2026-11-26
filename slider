@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <center>
+            <section>
+                <img class="myslides" src="skz4ever.jpg" style="height: 500px;" width="800px;">
+                <img class="myslides" src="bigbang img1.jpg" style="height: 500px;" width="800px;">
+                <img class="myslides" src="bts.jpg" style="height: 500px;" width="800px;">
+                <img class="myslides" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKw-uR7uOC652pufVzGtmcfc6m64_h9Qxg7ITRHKdROw&s=10" style="height: 500px;" width="800px;">
+            </section>
+        </center>
+        <script>
+
+            var myIndex = 0;
+            carousel();
+
+            function carousel() {
+                var i;
+                var slides = document.getElementsByClassName("myslides");
+                for (i = 0; i < slides.length; i++) {
+                    slides[i].style.display = "none";
+                }
+                myIndex++;
+                if (myIndex > slides.length) {
+                    myIndex = 1
+                }
+                slides[myIndex-1].style.display = "block";
+                setTimeout(carousel, 3000);
+            }
+            </script>
+    </body>
+</html>

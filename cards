@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Bean Cafe</title>
+
+    <style>
+        /* GENERAL STYLES */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Trebuchet MS', Arial, sans-serif;
+            background-color: #fff8f3;
+            color: #51433e;
+            line-height: 1.6;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, #ff9c91, #ffc5a8);
+            padding: 25px 8%;
+            text-align: center;
+        }
+
+        header h1 {
+            color: white;
+            font-size: 38px;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            color: #fff;
+            font-size: 17px;
+        }
+
+        /* NAVIGATION */
+        nav {
+            background-color: #fff;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #e77f78;
+            font-weight: bold;
+            margin: 0 18px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #a85f58;
+        }
+
+        /* MAIN CONTAINER */
+        .container {
+            width: 85%;
+            max-width: 1150px;
+            margin: 40px auto;
+        }
+
+        /* ABOUT SECTION */
+        .about {
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            margin-bottom: 50px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+
+        .about h2 {
+            color: #ed827b;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .about p {
+            font-size: 17px;
+            max-width: 750px;
+            margin: 0 auto;
+            color: #76665e;
+        }
+
+        .about .welcome {
+            font-size: 45px;
+            margin-bottom: 10px;
+        }
+
+        /* MENU SECTION */
+        .menu-section {
+            text-align: center;
+        }
+
+        .menu-section h2 {
+            font-size: 32px;
+            color: #ed827b;
+            margin-bottom: 10px;
+        }
+
+        .menu-intro {
+            color: #87756d;
+            margin-bottom: 30px;
+        }
+
+        /* MENU GRID */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        /* MENU CARD */
+        .menu-card {
+            background-color: white;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-align: left;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+        }
+
+        /* CARD IMAGE */
+        .food-image {
+            height: 190px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 85px;
+        }
+
+        .image1 {
+            background: linear-gradient(135deg, #ffd6c9, #ffb9a5);
+        }
+
+        .image2 {
+            background: linear-gradient(135deg, #ffe8ad, #ffc77d);
+        }
+
+        .image3 {
+            background: linear-gradient(135deg, #d4f1e4, #a8dec9);
+        }
+
+        .image4 {
+            background: linear-gradient(135deg, #e7d8ff, #cbb8f5);
+        }
+
+        .image5 {
+            background: linear-gradient(135deg, #ffdce9, #f7b6cf);
+        }
+
+        .image6 {
+            background: linear-gradient(135deg, #d8edff, #a9d5f4);
+        }
+
+        /* CARD DETAILS */
+        .card-content {
+            padding: 22px;
+        }
+
+        .card-content h3 {
+            color: #5d4941;
+            font-size: 21px;
+            margin-bottom: 8px;
+        }
+
+        .card-content p {
+            color: #8b7a71;
+            font-size: 14px;
+            margin-bottom: 15px;
+            min-height: 45px;
+        }
+
+        /* PRICE */
+        .price {
+            color: #e77f78;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #ed827b;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 60px;
+        }
+
+        footer p {
+            margin: 5px;
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 800px) {
+            .menu-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .container {
+                width: 90%;
+            }
+        }
+
+        @media (max-width: 550px) {
+            header h1 {
+                font-size: 29px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px 10px;
+            }
+
+            .menu-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about {
+                padding: 25px;
+            }
+
+            .about h2,
+            .menu-section h2 {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>☕ Little Bean Cafe</h1>
+        <p>A little cup of happiness in every visit!</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#menu">Our Menu</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main class="container" id="home">
+
+        <!-- ABOUT SECTION -->
+        <section class="about" id="about">
+
+            <div class="welcome">🐻 ☕ 🌸</div>
+
+            <h2>About Little Bean Cafe</h2>
+
+            <p>
+                Welcome to Little Bean Cafe, your cozy little corner
+                for delicious coffee, freshly baked treats, and happy
+                moments! We believe that every cup of coffee should
+                bring a smile. Whether you're meeting friends, studying,
+                or indeed just to relax, we're delighted to have you here.
+            </p>
+
+        </section>
+
+        <!-- MENU SECTION -->
+        <section class="menu-section" id="menu">
+
+            <h2>Our Menu</h2>
+
+            <p class="menu-intro">
+                Made with love, served with a smile! 💕
+            </p>
+
+            <div class="menu-grid">
+
+                <!-- CARD 1 -->
+                <div class="menu-card">
+                    <div class="food-image image1">
+                        ☕
+                    </div>
+
+                    <div class="card-content">
+                        <h3>Classic Latte</h3>
+
+                        <p>
+                            Smooth espresso blended with
+                            creamy steamed milk.
+                        </p>
+
+                        <div class="price">$4.50</div>
+                    </div>
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="menu-card">
+                    <div class="food-image image2">
+                        🥐
+                    </div>
+
+                    <div class="card-content">
+                        <h3>Butter Croissant</h3>
+
+                        <p>
+                            Freshly baked, golden, flaky,
+                            and buttery goodness.
+                        </p>
+
+                        <div class="price">$3.75</div>
+                    </div>
+                </div>
+
+                <!-- CARD 3 -->
+                <div class="menu-card">
+                    <div class="food-image image3">
+                        🍵
+                    </div>
+
+                    <div class="card-content">
+                        <h3>Matcha Latte</h3>
+
+                        <p>
+                            A refreshing matcha drink
+                            with smooth, creamy milk.
+                        </p>
+
+                        <div class="price">$5.00</div>
+                    </div>
+                </div>
+
+                <!-- CARD 4 -->
+                <div class="menu-card">
+                    <div class="food-image image4">
+                        🍰
+                    </div>
+
+                    <div class="card-content">
+                        <h3>Strawberry Cake</h3>
+
+                        <p>
+                            Soft vanilla cake topped
+                            with fresh strawberries.
+                        </p>
+
+                        <div class="price">$6.25</div>
+                    </div>
+                </div>
+
+                <!-- CARD 5 -->
+                <div class="menu-card">
+                    <div class="food-image image5">
+                        🧁
+                    </div>
+
+                    <div class="card-content">
+                        <h3>Vanilla Cupcake</h3>
+
+                        <p>
+                            A fluffy vanilla cupcake
+                            with sweet buttercream frosting.
+                        </p>
+
+                        <div class="price">$3.25</div>
+                    </div>
+                </div>
+
+                <!-- CARD 6 -->
+                <div class="menu-card">
+                    <div class="food-image image6">
+                        🧋
+                    </div>
+
+                    <div class="card-content">
+                        <h3>Caramel Milk Tea</h3>
+
+                        <p>
+                            Sweet and creamy milk tea
+                            with a delicious caramel flavour.
+                        </p>
+
+                        <div class="price">$5.50</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+        <p>☕ Little Bean Cafe</p>
+        <p>Made with love and a lit

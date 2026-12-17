@@ -1,0 +1,14 @@
+.pimg1, .pimg2 {
+    position: relative;
+    opacity: 0.70;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.pimg1 {
+    background-image: url("https://akm-img-a-in.tosshub.com/sites/visualstory/wp/2023/06/bts-billboard-.jpeg");
+    min-height: 400px;
+}
+

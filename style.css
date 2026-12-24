@@ -1,6 +1,5 @@
 .pimg1, .pimg2 {
     position: relative;
-    opacity: 0.70;
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -8,8 +7,42 @@
 }
 
 .pimg1 {
-    background-image: url("https://akm-img-a-in.tosshub.com/sites/visualstory/wp/2023/06/bts-billboard-.jpeg");
+    background-image: url("https://4kwallpapers.com/images/walls/thumbs_2t/9205.png");
     min-height: 400px;
 }
 
-1
+.pimg2 {
+    background-image: url("https://4kwallpapers.com/images/walls/thumbs_2t/8180.jpg");
+    min-height: 400px;
+}
+
+.section {
+    text-align: center;
+    padding: 50px 80px;
+}
+
+.section-dark {
+    background-color: black;
+    color: white;
+}
+
+.ptext {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    text-align: center;
+    font-size: 27px;
+    letter-spacing: 10px;
+    text-transform: uppercase;
+}
+
+.ptext .border {
+    color: whitesmoke;
+    padding: 20px;
+}
+
+@media(max-width:568px){
+    .pimg1, .pimg2 {
+        background-attachment: scroll;
+    }
+}

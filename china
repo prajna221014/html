@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>dragon residency</title>
+    <link rel="stylesheet" href="website.css" />
+</head>
+
+<body>
+    <div class="topnav">
+        <a class="active" href="#home">home</a>
+        <a href="#about">about</a>
+        <a href="#menu">menu</a>
+        <a href="gallery">gallery</a>
+        <a href="contact">contact</a>
+    </div>
+
+    <div class="pimg1" id="home">
+        <div class="petext">
+            <span class="border">dragon residency</span>
+
+            <p id="tagline">irresistable dragons</p>
+        </div>
+    </div>
+
+    <section class="section" id="about">
+        <h2> welcome to dragon residency</h2>
+
+        <P>
+        **Welcome to Dragon Residency!**
+
+        We are delighted to have you here. Enjoy our delicious food, 
+        warm hospitality, and a wonderful dining experience.
+        
+        Thank you for choosing Dragon Residency.
+        We hope you have a great time with us!
+        </P>
+    </section>
+
+    <div class="pimg2">
+        <div class="petext">
+            <span class="border-trans">Taste.Enjoy.Repeat</span>
+        </div>
+    </div>
+
+    <section class="section menu" id="menu">
+        <h2>our popular dishes</h2>
+        
+        <div class="food-container">
+            <div class="food-card">
+                <h3>haka noodles</h3>
+
+                <p>
+                    Haka noodles are a delicious Indo-Chinese dish made with noodles, 
+                    fresh vegetables, and tasty sauces. They are stir-fried with 
+                    spices and loved for their flavour and aroma.
+                </p>
+            </div>
+
+            <div class="food-card">
+                <h3>dumplings</h3>
+                <p>
+                    Dumplings are a delicious snack made with soft dough
+                    filled with vegetables or meat. They are usually 
+                    steamed or fried and served with spicy chutney or 
+                    sauce. Dumplings are loved for their tasty filling 
+                    and soft texture.
+                </p>
+            </div>
+
+             <div class="food-card">
+                <h3>momos</h3>
+                <p>
+                    Momos are a popular and delicious snack made with 
+                    soft dough filled with vegetables or meat. 
+                    They are usually steamed or fried and served 
+                    with spicy chutney. Momos are loved for their 
+                    juicy filling and tasty flavour.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <div class="pimg3" id="gallery">
+        <div class="petext">
+            <span class="border">Authentic Flavours, Unforgettable Moments.</span>
+        </div>
+    </div>
+
+    <section class="section contact" id="contact">
+        <h2>visit us</h2>
+
+        <p>enjoy your stay</p>
+
+        <p> 21 chines dragon street, dragon city</p>
+
+        <p> +44 7562435762</p>
+
+        <p>chinesdragon@dragoncity.com</p>
+
+        <button>learn more</button>
+    </section>
+
+    <section class="section-dark">
+        <p>2027 dragon residency restaurant</p>
+
+        <p>made with lots of love for food lovers! (^-^)</p>
+    </section>
+</body>
+</html>
